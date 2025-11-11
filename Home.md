@@ -58,6 +58,4 @@ Petrides, K. V., Pita, R., & Kokkinaki, F. (2007). The location of trait emotion
 
 Salovey, P., & Mayer, J. D. (1990). Emotional intelligence. *Imagination, Cognition and Personality*, *9*(3), 185–211.
 
----
-
-Would you like me to find a recent empirical study that supports the link between EI and leadership effectiveness?
+(AI assisted write-up).
