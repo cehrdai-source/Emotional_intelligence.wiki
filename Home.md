@@ -1,5 +1,5 @@
 Welcome to the Emotional_intelligence wiki!
-Certainly. Here is the academic write-up on emotional intelligence with a list of key references formatted in APA style.
+
 
 ## Emotional Intelligence: A Critical Review of Theory and Application
 
