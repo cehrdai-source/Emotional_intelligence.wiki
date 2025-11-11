@@ -2,7 +2,7 @@ Welcome to the Emotional_intelligence wiki!
 
 
 ## Emotional Intelligence: A Critical Review of Theory and Application
-
+Reviewed by Dr. Shyam Prasad Acharya </br> `br`
 Emotional Intelligence (EI), often abbreviated as **EQ** (Emotional Quotient), represents a crucial area of study in psychology, distinct from traditional cognitive intelligence (IQ). It is broadly defined as the **ability to perceive, use, understand, and manage one's own emotions, and the emotions of others**, using this information to guide thinking and behavior, ultimately promoting emotional and intellectual growth. 
 
 ---
