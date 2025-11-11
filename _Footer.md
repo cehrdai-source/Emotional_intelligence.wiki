@@ -1,1 +1,1 @@
-If you are writing articles, you can publish from www.openaijournal.org. 
+If you are writing articles, you can publish from https://openaijournal.org. 
